@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Mundo ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hearts"></div>
+    
+    <header>
+           <section class="hero">
+            <div class="hero-content">
+                <h2>Meu amor,</h2>
+                <p class="love-message">Você transformou minha vida em um mundo inteiro de felicidade.</p>
+                
+                <!-- Contador corrigido -->
+                <div class="counter" id="counter">
+                    <!-- O JavaScript vai preencher aqui -->
+                </div>
+
+                <button onclick="playMusic()" class="music-btn" id="musicBtn">🎵 Ouvir nossa música</button>
+            </div>
+        </section>
+
+        <nav class="nav-menu">
+            <a href="#historia">Nossa História</a>
+            <a href="#album">Álbum de Memórias</a>
+            <a href="#razoes">100 Razões</a>
+            <a href="#jogo">Nosso Jogo</a>
+            <a href="#carta">Carta pra Você</a>
+        </nav>
+
+              <section id="historia" class="section">
+            <h2>Nossa História</h2>
+            <div class="timeline" id="timeline">
+                <!-- O JavaScript vai preencher aqui -->
+            </div>
+        </section>
+        <section id="album" class="section">
+            <h2>Álbum de Memórias</h2>
+            <div class="gallery" id="gallery"></div>
+        </section>
+
+        <section id="razoes" class="section">
+            <h2>100 Razões que eu te amo</h2>
+            <button onclick="showRandomReason()" class="reason-btn">🎲 Surpreenda-me com uma razão</button>
+            <div id="reason-display" class="reason-display"></div>
+        </section>
+
+        <section id="jogo" class="section">
+            <h2>Jogo do Nosso Amor</h2>
+            <div id="quiz-container">
+                <p id="question" class="quiz-question"></p>
+                <div id="options" class="quiz-options"></div>
+                <button id="next-btn" onclick="nextQuestion()" style="display:none;">Próxima pergunta</button>
+            </div>
+        </section>
+
+        <section id="carta" class="section">
+            <h2>Uma Carta pra Você</h2>
+            <div class="letter">
+                <p>Meu amor,</p>
+                <p>Desde aquele 16 de maio de 2025, quando te dei meu primeiro beijo, soube que você era a pessoa certa.</p>
+                <p>Quero passar o resto da minha vida construindo esse nosso mundo lindo ao seu lado.</p>
+                <p class="signature">Com todo meu amor,<br>Seu namorado ❤️</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com muito ❤️ para o Dia dos Namorados</p>
+    </footer>
+
+    <!-- ÁUDIO ESCONDIDO -->
+    <audio id="ourSong" loop>
+        <source src="midia/tudo-aconteceu.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>
